@@ -3,21 +3,13 @@
 
 |Objective|Constraint|Function||---------|----------|--------|
 |No requirment of sales man|It takes lot of space n labour installation|Intuitive user experience with large touch screen|
-
 |Provide quick service to customers|Fraud Vandalism|Advanced griper and fast stocking|
-
 |One can by the product at any time (24×7)|Initial investment to install the Machine is quite high|Robot door with integrated dispensing plan|
-
 |It have its safety lock system|Machine requires regular repair and maintenance|Freely positionable dispensing points|
-
 |Support Customisation|It need 24×7 Electricity &internet|State of art technology for atmost security|
-
 |Enable Cash & Cashless payment methods|Limited Quantity (some limite may 300-400items can be bought)|Faster and more accurate dispensing|
-
 |It should dispense the desired products successfully after payment|The machine does not return money incase higher amount of money is inserted into system|----|
-
 |Attract better sales|It recieves a coins of 1,2 &5 or greater or equal to 5|------|
-
 |It should send a message to the customer after successful online transaction with Transaction ID|Coins of exact shape &size are required to operate the Machine|---|
 
 
